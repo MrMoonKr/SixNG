@@ -23,6 +23,7 @@ pub mod tattooproj;
 pub mod pedlook;
 pub mod packparts;
 pub mod pedset;
+pub mod pedpose;
 pub mod pedskel;
 pub mod bodyshape;
 pub mod headskin;
