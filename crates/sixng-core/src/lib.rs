@@ -21,6 +21,7 @@ pub mod partskin;
 pub mod pedtint;
 pub mod paths;
 pub mod pavement;
+pub mod pedschedules;
 pub mod outfit;
 pub mod peddeco;
 pub mod tattooproj;
