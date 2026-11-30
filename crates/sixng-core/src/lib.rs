@@ -99,6 +99,7 @@ pub mod gameexe;
 pub mod scan;
 pub mod sectorgrid;
 pub mod storyflow;
+pub mod storylayouts;
 pub mod shaderfx;
 pub mod surface;
 pub mod timecycle;
