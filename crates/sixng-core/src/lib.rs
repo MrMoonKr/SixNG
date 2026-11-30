@@ -85,6 +85,7 @@ pub mod vehicles;
 pub mod vehstickers;
 pub mod vehcolour;
 pub mod vehlights;
+pub mod vehplates;
 pub mod weapon;
 pub mod rpf9;
 pub mod rpf9toc;
